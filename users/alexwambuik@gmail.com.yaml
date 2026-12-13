@@ -8,6 +8,8 @@ preferences:
       view: tree
     services_collection:
       view: tree
+    projects_collection:
+      view: tree
   nav:
     content:
       reorder:

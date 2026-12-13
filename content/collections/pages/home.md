@@ -4,7 +4,7 @@ blueprint: homepage
 title: Home
 template: home
 updated_by: 40b3ce1a-342a-451d-9f4d-fa4aa4a56c17
-updated_at: 1792696416
+updated_at: 1797155152
 punch_line: 'Custom Software, Websites & Business Systems for Growing Businesses.'
 description: 'We help businesses scale through custom software, e-commerce platforms, ERP Systems, management systems and visual design.'
 hero_actions:
@@ -81,6 +81,26 @@ hero_description: 'We help businesses scale through custom software, e-commerce 
 recent_work_title: 'Recent Work'
 recent_work_description: 'Explore real-life examples of our successfully working projects'
 recent_works:
+  -
+    id: 50wBDctFMGDmxUy8-QJij
+    project_image: statamic_images/albachuza-collections.webp
+    project_title: 'Albachuza Collections'
+    project_description: 'We built a unified e-commerce and POS platform for a local footwear brand. By connecting their online store directly with in-person sales, we eliminated manual stock counting and gave the team real-time visibility into inventory and revenue, turning daily sales data into clear insights for smarter restocking and faster business decisions.'
+    project_tags:
+      -
+        id: YXcr9rhMpSJDUlNI9kl80
+        tag_title: E-Commerce
+      -
+        id: JGI3q6CPbg9THO9984KVm
+        tag_title: POS
+      -
+        id: dyGNYBcVxNLTTOtJnO_R1
+        tag_title: 'Company Website'
+    project_links:
+      -
+        id: AKLXp3l_9lwn5YSqF6Sx0
+        project_link_text: 'View Live Website'
+        project_link_url: 'https://albachuza.alsuwa.com'
   -
     id: M7kZGGMjY-fQtaTkFK9Gv
     project_image: statamic_images/shea254.webp

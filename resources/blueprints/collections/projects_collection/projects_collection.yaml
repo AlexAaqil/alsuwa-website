@@ -1,0 +1,77 @@
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        display: Content
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              required: true
+              validate:
+                - required
+          -
+            handle: description
+            field:
+              placeholder: 'Enter your description'
+              type: textarea
+              display: Description
+          -
+            handle: tags_grid
+            field:
+              type: grid
+              display: 'Tags Grid'
+              fields:
+                -
+                  handle: title
+                  field:
+                    type: text
+                    display: Title
+          -
+            handle: links_grid
+            field:
+              type: grid
+              display: 'Links Grid'
+              fields:
+                -
+                  handle: link_text
+                  field:
+                    type: text
+                    display: 'Link Text'
+                -
+                  handle: link_url
+                  field:
+                    type: link
+                    display: 'Link Url'
+          -
+            handle: image
+            field:
+              container: statamic_images
+              max_files: 1
+              min_files: 1
+              type: assets
+              display: Image
+          -
+            handle: is_featured
+            field:
+              type: toggle
+              display: 'Is Featured'
+          -
+            handle: is_published
+            field:
+              type: toggle
+              display: 'Is Published'
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug
+              localizable: true
+              validate: 'max:200'
+title: 'Projects Collection'
