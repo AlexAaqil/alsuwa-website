@@ -19,9 +19,9 @@ links_grid:
     link_text: 'View Live Website'
     link_url: 'https://albachuza.alsuwa.com'
 image: statamic_images/albachuza-collections.webp
-is_featured: false
+is_featured: true
 is_published: true
 updated_by: 40b3ce1a-342a-451d-9f4d-fa4aa4a56c17
-updated_at: 1797157152
+updated_at: 1797158034
 duplicated_from: 727ccf21-cc41-41fd-941d-a7d9150e5350
 ---

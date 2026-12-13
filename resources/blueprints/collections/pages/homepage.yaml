@@ -96,57 +96,6 @@ tabs:
               type: text
               display: 'Recent Work Description'
           -
-            handle: recent_works
-            field:
-              type: grid
-              display: 'Recent Works'
-              fields:
-                -
-                  handle: project_image
-                  field:
-                    container: statamic_images
-                    max_files: 1
-                    min_files: 1
-                    type: assets
-                    display: 'Project Image'
-                -
-                  handle: project_title
-                  field:
-                    type: text
-                    display: 'Project Title'
-                -
-                  handle: project_description
-                  field:
-                    type: textarea
-                    display: 'Project Description'
-                -
-                  handle: project_tags
-                  field:
-                    type: grid
-                    display: 'Project Tags'
-                    fields:
-                      -
-                        handle: tag_title
-                        field:
-                          type: text
-                          display: 'Tag Title'
-                -
-                  handle: project_links
-                  field:
-                    type: grid
-                    display: 'Project Links'
-                    fields:
-                      -
-                        handle: project_link_text
-                        field:
-                          type: text
-                          display: 'Project Link Text'
-                      -
-                        handle: project_link_url
-                        field:
-                          type: link
-                          display: 'Project Link URL'
-          -
             handle: pricing_title
             field:
               type: text
