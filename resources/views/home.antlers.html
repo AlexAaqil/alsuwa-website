@@ -52,40 +52,42 @@
 
     {{ partial:process }}
 
-    <section class="Works">
+    <section class="Portfolio">
         <div class="container-fluid">
             <div class="section-header text-center space-y-4 mb-4 lg:mb-8">
                 <h2 class="font-accent font-bold text-heading-text lg:text-l-text">{{ recent_work_title }}</h2>
                 <p class="lg:w-[60%] lg:mx-auto">{{ recent_work_description }}</p>
             </div>
 
-            <div class="content">
-                <div class="works-wrapper grid gap-8">
-                    {{ recent_works }}
-                        <div class="work grid lg:grid-cols-2 items-center gap-8 bg-highlight rounded-lg p-4">
-                            <div class="content space-y-4">
-                                <p class="title font-bold text-heading-text">{{ project_title }}</p>
-                                <p class="description">{{ project_description | nl2br }}</p>
+            <div class="portfolio-wrapper grid gap-8">
+                {{ collection:projects_collection is_featured:is="true" is_published:is="true" }}
+                    <div class="card grid lg:grid-cols-2 items-center gap-8 bg-highlight rounded-lg p-4">
+                        <div class="content space-y-4">
+                            <p class="title font-bold text-heading-text">{{ title }}</p>
+                            <p class="description">{{ description }}</p>
 
-                                <div class="badges">
-                                    {{ project_tags }}
-                                        <span>{{ tag_title }}</span>
-                                    {{ /project_tags }}
-                                </div>
-
-                                <div class="actions">
-                                    {{ project_links }}
-                                    <a href={{ project_link_url }} target="_blank" class="inline-link">{{ project_link_text }}</a>
-                                    {{ /project_links }}
-                                </div>
+                            <div class="badges">
+                                {{ tags_grid }}
+                                    <span>{{ title }}</span>
+                                {{ /tags_grid }}
                             </div>
 
-                            <div class="image w-full h-[30dvh] lg:h-[40dvh]">
-                                <img src={{ project_image:url }} alt={{ project_image:alt ?? project_title }} class="h-full w-full object-contain" />
+                            <div class="actions">
+                                {{ links_grid }}
+                                    <a href={{ link_url }} target="_blank" class="inline-link">{{ link_text }}</a>
+                                {{ /links_grid }}
                             </div>
                         </div>
-                    {{ /recent_works }}
-                </div>
+
+                        <div class="image w-full h-[30dvh] lg:h-[40dvh]">
+                            <img src={{ image }} alt={{ image:alt ?? title }} class="h-full w-full object-contain" />
+                        </div>
+                    </div>
+
+                    {{ if no_results }}
+                        <p class="text-caption-text col-span-full py-8 lg:text-center">No projects have been added yet.</p>
+                    {{ /if }}
+                {{ /collection:projects_collection }}
             </div>
         </div>
     </section>
